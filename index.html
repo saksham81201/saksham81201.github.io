@@ -193,13 +193,30 @@ I am driven by curiosity, continuous learning, and a desire to build solutions t
 
         <div class="content">
           <h3>The World Bank Group <span style="font-weight: normal;">| Washington, D.C. | Sep 2025 – Present</span></h3>
-          <p>
-            I work as a Data Scientist at the World Bank Group, where I design and deploy scalable enrichment and analytics
-            pipelines that support knowledge discovery, governance, and downstream decision-making across large document
-            collections.
-          </p>
+			<p>
+  			 I work as a Data Scientist at the World Bank Group, where I build LLM-based enrichment pipelines for large document
+  			 collections and led the migration of procurement data from Oracle to a Databricks lakehouse. My work supports knowledge
+  			 discovery, governance, and downstream decision-making.
+			</p>
 
           <ul>
+			<li>
+  			 <strong>Oracle-to-Lakehouse Migration (STEP 2.0)</strong><br>
+  			  Led the migration of procurement data from Oracle to a Databricks lakehouse across bronze, silver, and gold layers,
+  			  with no changes to downstream data contracts. Built config-driven ingestion for 41 entities and 54 DBT views that map
+  			  the new source schema to the structure existing models expect.
+			</li>
+			<li>
+  			 <strong>Versioned Views and Lineage-Based Cutover</strong><br>
+  			  Designed parallel v1/v2 views with fallback and rollback, so models could move to the new source and be switched back
+  		      if needed. Repointed 37 silver models and used Unity Catalog lineage to trace downstream impact, including hub views
+  			  feeding up to 16 gold views.
+			</li>
+		    <li>
+  			  <strong>Migration Validation and Playbook</strong><br>
+  			  Built set-difference, hash, and schema-drift checks to compare legacy and migrated data and catch mismatches.
+  			  Documented the process in a 9-step migration playbook.
+			</li>
             <li>
               <strong>End-to-End Enrichment Pipeline Architecture</strong><br>
               Architected a Databricks/Spark pipeline on DBFS to process PDFs at scale, including chunking, unified metadata,
